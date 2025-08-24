@@ -4,9 +4,15 @@
 - **Name**: GenericGameSystem
 - **Platform**: Resonite (VR Social Platform)
 - **Location**: `d:\Workspace\Resonite\GenericGameSystem`
+- **Purpose**: World-based modular game system collection for Resonite
+- **Target**: Developer community - systems designed to be picked apart and reused
+- **Architecture**: Built using Resonite's Protoflux visual scripting system
 
 ## Technology Stack
-- To be determined based on project exploration
+- **Primary**: Resonite Protoflux (visual scripting)
+- **Platform**: Resonite VR Social Platform
+- **Potential Future**: Godot integration for physics simulation
+- **Development Environment**: Windows with PowerShell
 
 ## Key Concepts and Decisions
 *This section will be updated as we make architectural and implementation decisions*
